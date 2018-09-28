@@ -3,9 +3,11 @@ Welcome to the Zolag_Archive wiki!
 # Work in Progress
 A list of what I am currently working on:
 
-### Commenced work on Introduction to the Buddhist Scriptures.
+### 2018-09-28
+Commenced work on Introduction to the Buddhist Scriptures.
 
-### Letters on Vipassana now published 24/9/18
+### 24/9/18
+Letters on Vipassana now published. 
 
 ### 2018-08-20 
 
