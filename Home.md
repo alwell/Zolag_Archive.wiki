@@ -3,6 +3,10 @@ Welcome to the Zolag_Archive wiki!
 # Work in Progress
 A list of what I am currently working on:
 
+### Commenced work on Introduction to the Buddhist Scriptures.
+
+### Letters on Vipassana now published 24/9/18
+
 ### 2018-08-20 
 
 - Paperback book version of the Buddha's Path estimated publication 1st December 2018. 
